@@ -127,7 +127,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:20px}
   <h1 aria-label="Ziad Raafat Morsy"><span><span class="l" style="animation-delay:.1s">Ziad</span> <span class="l" style="animation-delay:.25s">Raafat</span> <span class="l" style="animation-delay:.4s">Morsy</span></span></h1>
   <div class="role" aria-live="off"><span id="ty"></span><i></i></div>
   <p class="lead">I build fast, maintainable web apps and APIs with Angular and ASP.NET Core, from the database up to the last pixel. Based in Alexandria, Egypt.</p>
-  <div class="cta"><a class="btn p" href="#projects">See my projects</a><button type="button" class="btn" data-cv>View CV</button><a class="btn dl" href="Ziad_Raafat_Morsy_CV.docx" download>Download CV</a><a class="btn" href="https://github.com/Ziad2274" target="_blank" rel="noopener">GitHub</a></div>
+  <div class="cta"><a class="btn p" href="#projects">See my projects</a><button type="button" class="btn" data-cv>View CV</button><a class="btn dl" href="Ziad_Raafat_Morsy_CV.pdf" download>Download CV</a><a class="btn" href="https://github.com/Ziad2274" target="_blank" rel="noopener">GitHub</a></div>
 </section>
 
 <section id="about">
@@ -211,7 +211,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;padding:20px}
 </main>
 <div class="ov" id="cvov" role="dialog" aria-modal="true" aria-label="Curriculum vitae">
 <div class="cvbox">
-<div class="cvbar"><b>Ziad Raafat Morsy – CV</b><div><a class="btn p dl" style="text-decoration:none" href="Ziad_Raafat_Morsy_CV.docx" download>Download</a><button type="button" class="btn" id="cvx">Close</button></div></div>
+<div class="cvbar"><b>Ziad Raafat Morsy – CV</b><div><a class="btn p dl" style="text-decoration:none" href="Ziad_Raafat_Morsy_CV.pdf" download>Download</a><button type="button" class="btn" id="cvx">Close</button></div></div>
 <div class="cvbody">
 <p>Full-Stack Developer · Angular · ASP.NET Core · C#<br>Alexandria, Egypt · zraafat333@gmail.com · +20 122 459 4455<br>linkedin.com/in/ziad-raafat-015943181 · github.com/Ziad2274</p>
 <h4>Professional Summary</h4>
@@ -244,7 +244,7 @@ addEventListener("keydown",function(e){if(e.key==="Escape"&&ov.classList.contain
 var B64="",dl=null,btns=document.querySelectorAll(".dl");
 function blob(){var s=atob(B64),a=new Uint8Array(s.length);for(var i=0;i<s.length;i++)a[i]=s.charCodeAt(i);return new Blob([a],{type:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"})}
 btns.forEach(function(b){b.addEventListener("click",function(){if(!dl)return;
-  dl.save({filename:"Ziad_Raafat_Morsy_CV.docx",data:blob()}).catch(function(){})})});
+  dl.save({filename:"Ziad_Raafat_Morsy_CV.pdf",data:blob()}).catch(function(){})})});
 if(window.claude&&claude.use){claude.use("downloads").then(function(d){if(d){dl=d;btns.forEach(function(b){b.hidden=false})}}).catch(function(){})}
 })();
 </script>
